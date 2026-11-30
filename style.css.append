@@ -1,0 +1,12 @@
+
+/* Anthony De Los Santos author platform — content styles */
+.bio-page,.works-page{padding-top:7rem;padding-bottom:8rem}
+.bio-copy,.works-list{grid-column:2/-1}
+.bio-copy h2{font:500 clamp(2.2rem,4vw,3.8rem)/1.15 var(--serif);letter-spacing:-.035em;margin:0 0 1.5rem}
+.bio-copy>p{max-width:680px;color:#dbe3e9;font-size:.95rem;margin:0 0 1.2rem}
+.bio-page,.works-page{display:grid;grid-template-columns:1fr 3fr;gap:5%}
+.credential-list{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:2rem 0;padding:1.5rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.credential-list p{font-size:.82rem;margin:0;color:#dbe3e9}.credential-list strong{color:#c1d4e5;text-transform:uppercase;letter-spacing:.12em;font-size:.65rem}
+.works-list{display:grid;gap:1.4rem}.work-card{border-top:1px solid var(--line);padding:2rem 0 1.5rem}.work-card:last-child{border-bottom:1px solid var(--line)}
+.work-meta{color:#b8cce0;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}.work-card h2{font:500 clamp(2.2rem,4vw,4rem)/1.05 var(--serif);letter-spacing:-.04em;margin:.55rem 0 1rem}.work-card>p:not(.work-meta):not(.work-status){max-width:720px;color:#dbe3e9;font-size:.95rem}.work-status{font-size:.72rem;color:#aebdca;margin-top:1.2rem}.social-links a[rel]{scroll-margin-top:90px}
+@media(max-width:800px){.bio-page,.works-page{grid-template-columns:1fr}.bio-copy,.works-list{grid-column:1}.credential-list{grid-template-columns:1fr}.bio-page,.works-page{padding-top:4.7rem;padding-bottom:5rem}}
